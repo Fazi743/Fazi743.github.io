@@ -32,8 +32,8 @@ Sports, outdoor challenges, cultural programs, and community activities outside 
 
 <div class="act act--tall">
   <div class="act-gallery">
-    <a href="/images/activities/global-exchange-cultural-experience-2026.jpg" target="_blank">
-      <img src="/images/activities/global-exchange-cultural-experience-2026.jpg"
+    <a href="/images/activities/global-exchange-cultural-experience-2026.jpeg" target="_blank">
+      <img src="/images/activities/global-exchange-cultural-experience-2026.jpeg"
            alt="Global Exchange and Cultural Experience Program 2026"
            loading="lazy">
     </a>
