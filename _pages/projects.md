@@ -32,7 +32,7 @@ author_profile: true
 
 <div class="pcard">
   <div class="pcard__top">
-    <span class="badge badge--review">● Under Review</span>
+    <span class="badge badge--done">● Completed</span>
     <span class="pcard__date">📅 2025</span>
   </div>
   <h3 class="pcard__title">🤖 PlanRAG: Constraint-Aware LLM Agents for Decision Question Answering</h3>
