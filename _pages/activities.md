@@ -30,6 +30,21 @@ Sports, outdoor challenges, cultural programs, and community activities outside 
   </div>
 </div>
 
+<div class="act act--tall">
+  <div class="act-gallery">
+    <a href="/images/activities/global-exchange-cultural-experience-2026.jpg" target="_blank">
+      <img src="/images/activities/global-exchange-cultural-experience-2026.jpg"
+           alt="Global Exchange and Cultural Experience Program 2026"
+           loading="lazy">
+    </a>
+  </div>
+  <div class="act-body">
+    <span class="act-date">📅 Dec 22–23, 2026 · Seogwipo, Jeju, South Korea</span>
+    <h3 class="act-title">Global Exchange and Cultural Experience Program 🌏</h3>
+    <p>Participated in the Global Exchange and Cultural Experience Program organized by Jeju National University, bringing together domestic and international students through team building, collaborative activities, and AI education. Engaged in cross-cultural interaction while developing digital skills and promoting mutual understanding and respect.</p>
+  </div>
+</div>
+
 <div class="act act--square">
   <div class="act-gallery">
     <a href="/images/activities/jeju-cricket-2025-1.jpg" target="_blank"><img src="/images/activities/jeju-cricket-2025-1.jpg" alt="Batting at the Jeju City Cricket Association President's Cup" loading="lazy"></a>
